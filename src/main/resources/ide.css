@@ -1,0 +1,30 @@
+.code-area {
+    -fx-background-color: #1e1e1e;
+    -fx-font-family: "Monospaced";
+}
+
+.code-area .lineno {
+    -fx-text-fill: #858585;
+    -fx-background-color: #1e1e1e;
+    -fx-padding: 0 10 0 5;
+}
+
+/* Base punctuation, brackets, braces, and generic text */
+.code-area .text {
+    -fx-fill: #d4d4d4;
+}
+
+/* The typing cursor */
+.code-area .caret {
+    -fx-stroke: #d4d4d4;
+}
+
+/* VS Code Dark+ Exact Hex Codes (Bulletproof Specificity) */
+.code-area .text.control      { -fx-fill: #c586c0; -fx-font-weight: bold; } /* Purple */
+.code-area .text.preprocessor { -fx-fill: #c586c0; -fx-font-weight: bold; } /* Purple */
+.code-area .text.modifier     { -fx-fill: #569cd6; -fx-font-weight: bold; } /* Blue */
+.code-area .text.type         { -fx-fill: #4ec9b0; }                        /* Teal */
+.code-area .text.function     { -fx-fill: #dcdcaa; }                        /* Yellow */
+.code-area .text.number       { -fx-fill: #b5cea8; }                        /* Light Green */
+.code-area .text.string       { -fx-fill: #ce9178; }                        /* Orange/Brown */
+.code-area .text.comment      { -fx-fill: #6a9955; }                        /* Green */

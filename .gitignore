@@ -1,0 +1,19 @@
+# Compiled class file and Maven build directories
+target/
+*.class
+*.jar
+
+# Custom IDE Session data (We don't want to push your local open tabs!)
+.ide_session.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE configuration folders (if you are using VS Code, IntelliJ, or Eclipse to write this code)
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/

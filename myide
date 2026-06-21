@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# Find the true physical path of the script, piercing through any symlinks
+SCRIPT_PATH="$(readlink -f "${BASH_SOURCE[0]}")"
+SCRIPT_DIR="$(dirname "$SCRIPT_PATH")"
+
+# Execute the JAR file based on the true physical location
+java -jar "$SCRIPT_DIR/target/javafx-ide-1.0-SNAPSHOT.jar"
